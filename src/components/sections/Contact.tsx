@@ -40,14 +40,14 @@ export default function Contact() {
             </h2>
             <div className="divider mb-8" />
             <p className="font-body text-base text-narval-dark/85 leading-relaxed mb-10 max-w-sm">
-              Décrivez-nous votre projet. Notre équipe vous répond sous 24h
-              avec les disponibilités et une offre personnalisée.
+              Décrivez-nous votre projet. Notre équipe vous propose
+              les disponibilités et une offre personnalisée.
             </p>
 
             {/* Contact details */}
             <div className="flex flex-col gap-6">
               <a
-                href="tel:+33600000000"
+                href="tel:+33639980000"
                 className="flex items-center gap-4 group"
               >
                 <div className="w-10 h-10 border border-narval-dark/20 flex items-center justify-center group-hover:bg-narval-dark group-hover:border-narval-dark transition-all duration-300">
@@ -57,7 +57,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="font-body text-[10px] tracking-[0.2em] uppercase text-narval-slate mb-1">Téléphone</p>
-                  <p className="font-body text-sm text-narval-dark">+33 6 00 00 00 00</p>
+                  <p className="font-body text-sm text-narval-dark">+33 6 39 98 00 00</p>
                 </div>
               </a>
 
@@ -74,7 +74,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="font-body text-[10px] tracking-[0.2em] uppercase text-narval-slate mb-1">WhatsApp</p>
-                  <p className="font-body text-sm text-narval-dark">Réponse rapide garantie</p>
+                  <p className="font-body text-sm text-narval-dark">Échangeons en direct</p>
                 </div>
               </a>
 
@@ -103,10 +103,10 @@ export default function Contact() {
                   </svg>
                 </div>
                 <h3 className="font-display text-narval-dark mb-3" style={{ fontSize: "28px", fontWeight: 400 }}>
-                  Message envoyé
+                  Merci pour votre essai
                 </h3>
                 <p className="font-body text-sm text-narval-dark/60">
-                  Notre équipe vous répond dans les 24 heures.
+                  Narval est un projet de démonstration : votre message n’a été ni envoyé ni enregistré.
                 </p>
               </div>
             ) : (
@@ -167,7 +167,7 @@ export default function Contact() {
                     value={formData.telephone}
                     onChange={handleChange}
                     className="border-b border-narval-dark/20 focus:border-narval-teal outline-none py-3 bg-transparent font-body text-sm text-narval-dark placeholder:text-narval-dark/30 transition-colors duration-200"
-                    placeholder="+33 6 00 00 00 00"
+                    placeholder="+33 6 39 98 00 00"
                   />
                 </div>
 
@@ -209,7 +209,7 @@ export default function Contact() {
                 </button>
 
                 <p className="font-body text-[10px] text-center text-narval-dark/40 tracking-wider">
-                  Réponse garantie sous 24h · Devis sans engagement
+                  Site de démonstration · Aucune donnée n’est envoyée
                 </p>
               </form>
             )}

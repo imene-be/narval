@@ -37,7 +37,7 @@ export default function ContactPage() {
           </h1>
           <div className="divider mb-6" />
           <p className="font-body text-white/70 text-base max-w-xl leading-relaxed">
-            Notre équipe vous répond sous 24h avec une offre personnalisée.
+            Notre équipe vous propose une offre personnalisée.
           </p>
         </div>
       </div>
@@ -58,13 +58,13 @@ export default function ContactPage() {
                 </h2>
                 <div className="divider mb-8" />
                 <p className="font-body text-base text-narval-dark/85 leading-relaxed mb-10 max-w-sm">
-                  Décrivez-nous votre projet. Notre équipe vous répond sous 24h
-                  avec les disponibilités et une offre personnalisée.
+                  Décrivez-nous votre projet. Notre équipe vous propose
+                  les disponibilités et une offre personnalisée.
                 </p>
 
                 {/* Contact details */}
                 <div className="flex flex-col gap-6">
-                  <a href="tel:+33600000000" className="flex items-center gap-4 group">
+                  <a href="tel:+33639980000" className="flex items-center gap-4 group">
                     <div className="w-10 h-10 border border-narval-dark/20 flex items-center justify-center group-hover:bg-narval-dark group-hover:border-narval-dark transition-all duration-300">
                       <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="text-narval-dark group-hover:text-white transition-colors">
                         <path d="M2 2.5C2 2.5 3.5 1 5 2.5L6.5 4C7 4.5 7 5.5 6.5 6L6 6.5C6 6.5 7 8 10 10L10.5 9.5C11 9 12 9 12.5 9.5L14 11C15.5 12.5 14 14 14 14C14 14 11 16 6 10C0 4 2 2.5 2 2.5Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round"/>
@@ -72,7 +72,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-body text-[10px] tracking-[0.2em] uppercase text-narval-slate mb-1">Téléphone</p>
-                      <p className="font-body text-sm text-narval-dark">+33 6 00 00 00 00</p>
+                      <p className="font-body text-sm text-narval-dark">+33 6 39 98 00 00</p>
                     </div>
                   </a>
 
@@ -89,7 +89,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-body text-[10px] tracking-[0.2em] uppercase text-narval-slate mb-1">WhatsApp</p>
-                      <p className="font-body text-sm text-narval-dark">Réponse rapide garantie</p>
+                      <p className="font-body text-sm text-narval-dark">Échangeons en direct</p>
                     </div>
                   </a>
 
@@ -118,10 +118,10 @@ export default function ContactPage() {
                       </svg>
                     </div>
                     <h3 className="font-display text-narval-dark mb-3" style={{ fontSize: "28px", fontWeight: 400 }}>
-                      Message envoyé
+                      Merci pour votre essai
                     </h3>
                     <p className="font-body text-sm text-narval-dark/60">
-                      Notre équipe vous répond dans les 24 heures.
+                      Narval est un projet de démonstration : votre message n’a été ni envoyé ni enregistré.
                     </p>
                   </div>
                 ) : (
@@ -182,7 +182,7 @@ export default function ContactPage() {
                         value={formData.telephone}
                         onChange={handleChange}
                         className="border-b border-narval-dark/20 focus:border-narval-teal outline-none py-3 bg-transparent font-body text-sm text-narval-dark placeholder:text-narval-dark/30 transition-colors duration-200"
-                        placeholder="+33 6 00 00 00 00"
+                        placeholder="+33 6 39 98 00 00"
                       />
                     </div>
 
@@ -224,7 +224,7 @@ export default function ContactPage() {
                     </button>
 
                     <p className="font-body text-[10px] text-center text-narval-dark/40 tracking-wider">
-                      Réponse garantie sous 24h · Devis sans engagement
+                      Site de démonstration · Aucune donnée n’est envoyée
                     </p>
                   </form>
                 )}

@@ -55,7 +55,7 @@ const sections = [
     contenu: (
       <>
         <p>
-          Le formulaire de contact présent sur ce site collecte uniquement les informations que vous saisissez volontairement (nom, email, message) dans le but de répondre à votre demande. Ces données ne sont ni stockées en base de données, ni revendues, ni utilisées à des fins commerciales.
+          Narval Yachting est un projet de démonstration : le formulaire de contact n’envoie et n’enregistre aucune donnée. Ce que vous saisissez reste dans votre navigateur et disparaît quand vous quittez la page.
         </p>
         <p>
           Conformément au règlement européen RGPD, vous disposez d&apos;un droit d&apos;accès, de rectification et de suppression de vos données. Pour toute demande :
